@@ -1277,7 +1277,7 @@ int main(void)
 	_getch();
 }
 */
-/*
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
@@ -1313,7 +1313,7 @@ int main(void)
 	for (i = 0; i < N; i++) {
 		printf("%d ", b[i]);
 	}
-
+	printf("");
     _getch();
 }
-*/
+
